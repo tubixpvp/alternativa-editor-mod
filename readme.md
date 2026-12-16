@@ -13,7 +13,7 @@ This is a modded AlternativaEditor (Tanki map editor)
 ## Notice
 The editor was originally created by and belongs to [AlternativaGames](https://github.com/AlternativaPlatform). This mod uses decompiled and restored code of their editor. Even though it has been discontinued by the owners, I suggest to only use the contents of this respository in educational purposes. **I do not own it, use at your own risk.**
 
-All code that was written by me ((Tubix)[https://github.com/tubixpvp]) as a part of modification is licensed under [LICENSE](LICENSE).
+All code that was written by me ([Tubix](https://github.com/tubixpvp)) as a part of modification is licensed under [LICENSE](LICENSE).
 
 ## How to run
 To run the editor you need to install [Adobe/Harman AIR](https://airsdk.harman.com/runtime) of version 51 or higher.
